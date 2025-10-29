@@ -86,7 +86,7 @@ DATABASES = {
         'ENGINE': 'django.db.backends.mysql',
         'NAME': 'sfas_db',
         'USER': 'root',
-        'PASSWORD': 'root',
+        'PASSWORD':'905900',
         'HOST': 'localhost',
         'PORT':'3306',
     }
